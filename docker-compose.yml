@@ -1,0 +1,14 @@
+services:
+  aurora:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      DEMO: ${DEMO:-1}
+      SESSION_SECRET: ${SESSION_SECRET:-}
+      DATABASE_URL: ${DATABASE_URL:-sqlite:////data/aurora.db}
+      CORS: ${CORS:-http://localhost:8000}
+    volumes:
+      - mission:/data
+volumes:
+  mission:
