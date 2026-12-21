@@ -1,0 +1,194 @@
+{
+  "voltage": [
+    "Power",
+    "V",
+    25.0,
+    31.0
+  ],
+  "current": [
+    "Power",
+    "A",
+    -5.0,
+    6.0
+  ],
+  "charge": [
+    "Power",
+    "%",
+    50.0,
+    100.0
+  ],
+  "panel_voltage": [
+    "Power",
+    "V",
+    0.0,
+    42.0
+  ],
+  "panel_current": [
+    "Power",
+    "A",
+    0.0,
+    7.0
+  ],
+  "generation": [
+    "Power",
+    "W",
+    0.0,
+    210.0
+  ],
+  "consumption": [
+    "Power",
+    "W",
+    45.0,
+    130.0
+  ],
+  "internal": [
+    "Thermal",
+    "C",
+    10.0,
+    35.0
+  ],
+  "battery_temp": [
+    "Thermal",
+    "C",
+    8.0,
+    34.0
+  ],
+  "panel_temp": [
+    "Thermal",
+    "C",
+    -45.0,
+    65.0
+  ],
+  "cooling": [
+    "Thermal",
+    "%",
+    0.0,
+    95.0
+  ],
+  "signal": [
+    "Communications",
+    "dBm",
+    -98.0,
+    -55.0
+  ],
+  "snr": [
+    "Communications",
+    "dB",
+    8.0,
+    36.0
+  ],
+  "loss": [
+    "Communications",
+    "%",
+    0.0,
+    5.0
+  ],
+  "transmission": [
+    "Communications",
+    "Mbps",
+    1.0,
+    25.0
+  ],
+  "link": [
+    "Communications",
+    "bool",
+    1.0,
+    1.0
+  ],
+  "roll": [
+    "Attitude",
+    "deg",
+    -2.0,
+    2.0
+  ],
+  "pitch": [
+    "Attitude",
+    "deg",
+    -2.0,
+    2.0
+  ],
+  "yaw": [
+    "Attitude",
+    "deg",
+    -2.0,
+    2.0
+  ],
+  "angular_rate": [
+    "Attitude",
+    "deg/s",
+    -0.5,
+    0.5
+  ],
+  "pointing_error": [
+    "Attitude",
+    "deg",
+    0.0,
+    2.0
+  ],
+  "wheel": [
+    "Attitude",
+    "rpm",
+    500.0,
+    4800.0
+  ],
+  "cpu": [
+    "Computing",
+    "%",
+    0.0,
+    85.0
+  ],
+  "memory": [
+    "Computing",
+    "%",
+    0.0,
+    85.0
+  ],
+  "storage": [
+    "Computing",
+    "%",
+    0.0,
+    92.0
+  ],
+  "latency": [
+    "Computing",
+    "ms",
+    0.0,
+    100.0
+  ],
+  "errors": [
+    "Computing",
+    "count",
+    0.0,
+    3.0
+  ],
+  "active": [
+    "Payload",
+    "bool",
+    0.0,
+    1.0
+  ],
+  "payload_power": [
+    "Payload",
+    "W",
+    0.0,
+    60.0
+  ],
+  "payload_temp": [
+    "Payload",
+    "C",
+    5.0,
+    42.0
+  ],
+  "production": [
+    "Payload",
+    "Mbps",
+    0.0,
+    30.0
+  ],
+  "sensor_ready": [
+    "Payload",
+    "bool",
+    1.0,
+    1.0
+  ]
+}
